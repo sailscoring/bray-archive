@@ -85,6 +85,222 @@
       "pages": [
         { "halsailSeriesId": 93438, "name": "Overall", "title": "F15Plus, Winter Series 2025/2026 (dinghies) · HP scoring" }
       ]
+    },
+    {
+      "key": "bray-2025-cruisers",
+      "season": "2025",
+      "slug": "cruisers",
+      "name": "Cruisers 2025",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday and Sunday series and the Instructor race are scored separately and are not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's HalSail results.",
+      "pages": [
+        { "halsailSeriesId": 86888, "name": "Overall", "slug": "overall", "title": "Cruisers, Cruisers Overall (ECHO) 2025" },
+        { "halsailSeriesId": 86896, "name": "Saturday Series", "slug": "saturday", "title": "Cruisers, Cruisers Saturdays 2025" },
+        { "halsailSeriesId": 86895, "name": "Weekday Series", "slug": "weekday", "title": "Cruisers, Cruisers Weekday 2025" },
+        { "halsailSeriesId": 86890, "name": "Coastal Series", "slug": "coastal", "title": "Cruisers, Cruisers Coastal 2025" },
+        { "halsailSeriesId": 86891, "name": "Holiday Series", "slug": "holiday", "title": "Cruisers, Cruisers Holiday 2025" },
+        { "halsailSeriesId": 86894, "name": "Sunday Series", "slug": "sunday", "title": "Cruisers, Cruiser Sundays 2025" },
+        { "halsailSeriesId": 91432, "name": "Instructor Race", "slug": "instructor-race", "title": "Race 1, 3 Sep 2025 19:00:00, race officer was Colbert Byrne, wind was -" }
+      ]
+    },
+    {
+      "key": "bray-2025-single-handed",
+      "season": "2025",
+      "slug": "single-handed",
+      "name": "Single Handed Race 2025",
+      "pages": [
+        { "halsailSeriesId": 89816, "name": "Overall", "title": "Race 1, 15 Jun 2025 14:05:00, race officer was Self start, wind was -" }
+      ]
+    },
+    {
+      "key": "bray-2024-25-winter-series",
+      "season": "2024-25",
+      "slug": "winter-series",
+      "name": "Winter Series 2024/25",
+      "seriesNote": "Bray Sailing Club scores this series high-point: the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "halsailSeriesId": 86846, "name": "Overall", "title": "F15Plus, Winter Series 2024/25 · HP scoring" }
+      ]
+    },
+    {
+      "key": "bray-2025-sunday-dinghy-series",
+      "season": "2025",
+      "slug": "sunday-dinghy-series",
+      "name": "Sunday Dinghy Series 2025",
+      "seriesNote": "Bray Sailing Club scores this series high-point: the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "halsailSeriesId": 86876, "name": "Overall", "title": "F15Plus, Dinghies Sunday · HP scoring" }
+      ]
+    },
+    {
+      "key": "bray-2025-midsummer-regatta",
+      "season": "2025",
+      "slug": "midsummer-regatta",
+      "name": "Midsummer Regatta 2025",
+      "pages": [
+        { "halsailSeriesId": 87004, "name": "Lasers", "slug": "lasers", "title": "Midsummer 2025 ILCA, MidSummer Lasers" },
+        { "halsailSeriesId": 89874, "name": "Other Dinghies", "slug": "other-dinghies", "title": "MidSummer 2025 other dinghies, MidSummer Others" }
+      ]
+    },
+    {
+      "key": "bray-2025-junior-regatta",
+      "season": "2025",
+      "slug": "junior-regatta",
+      "name": "Junior Regatta 2025",
+      "pages": [
+        { "halsailSeriesId": 90076, "name": "Lasers", "slug": "lasers", "title": "Junior Regatta 2025 Lasers, Junior Regatta 2025" },
+        { "halsailSeriesId": 90082, "name": "Mixed PY", "slug": "mixed-py", "title": "Junior Regatta 2025 Mixed PY, Junior Regatta 2025" },
+        { "halsailSeriesId": 90078, "name": "Picos", "slug": "picos", "title": "Junior Regatta 2025 Picos, Junior Regatta 2025" }
+      ]
+    },
+    {
+      "key": "bray-2025-murdoch-regatta",
+      "season": "2025",
+      "slug": "murdoch-regatta",
+      "name": "Murdoch Regatta 2025",
+      "pages": [
+        { "halsailSeriesId": 91162, "name": "Single Handed", "slug": "single-handed", "title": "Murdoch Dinghy Regatta 2025 - single handed, Murdoch Dinghy Regatta 2025 - mixed Laser fleet" },
+        { "halsailSeriesId": 91163, "name": "Double Handed", "slug": "double-handed", "title": "Murdoch Dinghy Regatta 2025 - double handed, Murdoch Dinghy Regatta 2025 - mixed PY fleet" }
+      ]
+    },
+    {
+      "key": "bray-2024-cruisers",
+      "season": "2024",
+      "slug": "cruisers",
+      "name": "Cruisers 2024",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday and Sunday series are scored separately and are not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's results website.",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2024/overallseries2024os.html", "name": "Overall", "slug": "overall", "title": "Overall series 2024", "races": true },
+        { "url": "http://results.braysailingclub.ie/2024/saturdayseries2024os.html", "name": "Saturday Series", "slug": "saturday", "title": "Saturday series 2024", "races": true },
+        { "url": "http://results.braysailingclub.ie/2024/weekdayseries2024os.html", "name": "Weekday Series", "slug": "weekday", "title": "Weekday series 2024", "races": true },
+        { "url": "http://results.braysailingclub.ie/2024/coastalseries2024os.html", "name": "Coastal Series", "slug": "coastal", "title": "Coastal series 2024", "races": true },
+        { "url": "http://results.braysailingclub.ie/2024/holidayseries2024os.html", "name": "Holiday Series", "slug": "holiday", "title": "Holiday series 2024", "races": true },
+        { "url": "http://results.braysailingclub.ie/2024/sundayseries2024os.html", "name": "Sunday Series", "slug": "sunday", "title": "Sunday series 2024", "races": true }
+      ]
+    },
+    {
+      "key": "bray-2023-cruisers",
+      "season": "2023",
+      "slug": "cruisers",
+      "name": "Cruisers 2023",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday series is scored separately and is not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's results website.",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2023/overallseries2023os.html", "name": "Overall", "slug": "overall", "title": "Overall series 2023", "races": true },
+        { "url": "http://results.braysailingclub.ie/2023/saturdayseries2023os.html", "name": "Saturday Series", "slug": "saturday", "title": "Saturday series 2023", "races": true },
+        { "url": "http://results.braysailingclub.ie/2023/weekdayseries2023os.html", "name": "Weekday Series", "slug": "weekday", "title": "Weekday series 2023", "races": true },
+        { "url": "http://results.braysailingclub.ie/2023/coastalseries2023os.html", "name": "Coastal Series", "slug": "coastal", "title": "Coastal series 2023", "races": true },
+        { "url": "http://results.braysailingclub.ie/2023/holidayseries2023os.html", "name": "Holiday Series", "slug": "holiday", "title": "Holiday series 2023", "races": true }
+      ]
+    },
+    {
+      "key": "bray-2022-cruisers",
+      "season": "2022",
+      "slug": "cruisers",
+      "name": "Cruisers 2022",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday series is scored separately and is not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's results website.",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2022/overallseries2022os.html", "name": "Overall", "slug": "overall", "title": "Overall series 2022", "races": true },
+        { "url": "http://results.braysailingclub.ie/2022/saturdayseries2022os.html", "name": "Saturday Series", "slug": "saturday", "title": "Saturday series 2022", "races": true },
+        { "url": "http://results.braysailingclub.ie/2022/weekdayseries2022os.html", "name": "Weekday Series", "slug": "weekday", "title": "Weekday series 2022", "races": true },
+        { "url": "http://results.braysailingclub.ie/2022/coastalseries2022os.html", "name": "Coastal Series", "slug": "coastal", "title": "Coastal series 2022", "races": true },
+        { "url": "http://results.braysailingclub.ie/2022/holidayseries2022os.html", "name": "Holiday Series", "slug": "holiday", "title": "Holiday series 2022", "races": true }
+      ]
+    },
+    {
+      "key": "bray-2021-cruisers",
+      "season": "2021",
+      "slug": "cruisers",
+      "name": "Cruisers 2021",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's website. The club published the standings only, not the races.",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1050795/display", "name": "Overall", "slug": "overall", "title": "Overall series 2021" },
+        { "url": "https://www.braysailingclub.ie/uploads/1050797/display", "name": "Saturday Series", "slug": "saturday", "title": "Saturday series 2021" },
+        { "url": "https://www.braysailingclub.ie/uploads/1050799/display", "name": "Weekday Series", "slug": "weekday", "title": "Weekday series 2021" },
+        { "url": "https://www.braysailingclub.ie/uploads/1050793/display", "name": "Coastal Series", "slug": "coastal", "title": "Coastal series 2021" }
+      ]
+    },
+    {
+      "key": "bray-2024-keelboat-regatta",
+      "season": "2024",
+      "slug": "keelboat-regatta",
+      "name": "Keelboat Regatta 2024",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2024/regatta2024os.html", "name": "Overall", "title": "Regatta 2024", "races": true }
+      ]
+    },
+    {
+      "key": "bray-2022-keelboat-regatta",
+      "season": "2022",
+      "slug": "keelboat-regatta",
+      "name": "Keelboat Regatta 2022",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2022/keelboatregatta2022os.html", "name": "Overall", "title": "Bray SC Keelboat Regatta 2022", "races": true }
+      ]
+    },
+    {
+      "key": "bray-2023-single-handed",
+      "season": "2023",
+      "slug": "single-handed",
+      "name": "Single Handed Race 2023",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2023/overallseries2023p08.html", "name": "Overall", "title": "Single handed" }
+      ]
+    },
+    {
+      "key": "bray-2022-single-handed",
+      "season": "2022",
+      "slug": "single-handed",
+      "name": "Single Handed Race 2022",
+      "pages": [
+        { "url": "http://results.braysailingclub.ie/2022/overallseries2022p07.html", "name": "Overall", "title": "Single handed" }
+      ]
+    },
+    {
+      "key": "bray-2023-24-winter-series",
+      "season": "2023-24",
+      "slug": "winter-series",
+      "name": "Winter Series 2023/24",
+      "seriesNote": "Bray Sailing Club scores this series high-point: the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1843613/display", "name": "Overall", "title": "Winter Series 2023/24 (Jan/Mar24)" }
+      ]
+    },
+    {
+      "key": "bray-2024-sunday-dinghy-series",
+      "season": "2024",
+      "slug": "sunday-dinghy-series",
+      "name": "Sunday Dinghy Series 2024",
+      "seriesNote": "Bray Sailing Club scores this series high-point: the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1843615/display", "name": "Overall", "title": "Sunday Series 2024 (April)" }
+      ]
+    },
+    {
+      "key": "bray-2024-midsummer-regatta",
+      "season": "2024",
+      "slug": "midsummer-regatta",
+      "name": "Midsummer Regatta 2024",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1843605/display", "name": "Midsummer Regatta 2024", "title": "MidSummer 2024", "sections": ["DH Fleet", "SH Fleet"] }
+      ]
+    },
+    {
+      "key": "bray-2024-murdoch-regatta",
+      "season": "2024",
+      "slug": "murdoch-regatta",
+      "name": "Murdoch Regatta 2024",
+      "seriesNote": "The club published these results from a file it named as a draft; no later version was published.",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1843603/display", "name": "Murdoch Regatta 2024", "title": "Murdoch 2024", "sections": ["CLASSIC Fleet", "DH Fleet", "SH Fleet"], "encoding": "windows-1252" }
+      ]
+    },
+    {
+      "key": "bray-2024-junior-regatta",
+      "season": "2024",
+      "slug": "junior-regatta",
+      "name": "Junior Regatta 2024",
+      "pages": [
+        { "url": "https://www.braysailingclub.ie/uploads/1488441/display", "name": "Junior Regatta 2024", "title": "Bray Sailing Club Junior Regatta 2024", "sections": ["Double handed Fleet", "ILCA Fleet", "Pico Fleet"] }
+      ]
     }
   ]
 }

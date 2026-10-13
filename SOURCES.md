@@ -1,7 +1,8 @@
 # Sources
 
-Everything under `sources/halsail.com/` is captured by `pnpm capture` and
-written as received — verbatim, third-party, never edited by hand.
+Everything under `sources/` except `series.json` is captured by
+`pnpm capture` and written as received — verbatim, third-party, never edited
+by hand.
 
 ## Where Bray publishes
 
@@ -16,7 +17,12 @@ which only link out to HalSail:
   — the Summer Series, the Midsummer Twilight, Junior and Murdoch regattas
   (one link per class), and the 2025/26 Winter Series.
 
-Older seasons are linked from the same site's older-results pages.
+Older seasons are linked from the same site's older-results pages, one per
+season: `/older-results/2021-3` to `/older-results/2025-1` for the cruisers,
+`/older-results-1/2024-2` and `/older-results-1/2025` for the dinghies, and
+`/2024-2/junior-results`. Nothing is listed before 2021. The club moved to
+HalSail in 2025; before that the cruisers were scored in Sail100 and the
+dinghies in Sailwave, and published on the club's own website.
 
 ## HalSail's model
 
@@ -58,3 +64,33 @@ parses:
   is published as a race result for that reason.
 - A captured fragment carries a "Database last queried at …" tooltip, so a
   re-capture of an unchanged series still shows a one-line diff.
+
+## Before HalSail: the club's website
+
+| URL | Captured as |
+|-----|-------------|
+| `http://results.braysailingclub.ie/{year}/{page}.html` | `sources/results.braysailingclub.ie/{year}/{page}.html` — the 2022–2024 cruiser results |
+| `https://www.braysailingclub.ie/uploads/{id}/display` | `sources/www.braysailingclub.ie/uploads/{id}/display.html` — files the club uploaded |
+
+The results site is Sail100's own output, uploaded as it was generated. Each
+series has a standings page, `{series}{year}os.html` ("overall series"), whose
+race columns are headed with the race's code and date ("S2 270523" — Saturday
+race 2, 27 May 2023) and link to that race's own page, `{series}{year}NN.html`.
+The race pages carry each boat's finish and elapsed times, handicap and
+corrected time; they are captured and published as each race's table. A race
+the club published on its own — the single-handed race — is one race page and
+no standings.
+
+The club's index pages link the results site with a user name and password in
+the URL. The site does not ask for them, and they are not used or recorded
+here.
+
+An upload's link answers with a redirect to a short-lived signed S3 URL; the
+capture follows it and saves the file under the upload's stable path. The
+website answers 406 to a request that does not accept HTML, which is why the
+capture sends an `Accept` header. The uploads are:
+
+- the 2021 cruiser standings, Sail100 standings pages without their race
+  pages (which link to files that were never uploaded);
+- the 2024 dinghy results, Sailwave pages, one of which (the Murdoch Regatta)
+  is a copy saved from a web browser.

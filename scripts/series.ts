@@ -2,17 +2,19 @@
  * `sources/series.json` — the curated series list, and the only hand-written
  * input this repo has.
  *
- * Bray Sailing Club scores on HalSail, where a results URL names one
- * (racing class × series) pair by its HalSail `seriesId`. This file groups
- * those pages into as-published series — the cruiser season's tandem series
- * become one series of several pages, a regatta's classes one series with a
- * page per class — and pins what the pages cannot state for themselves: the
- * season, the slug, the display names. Everything else (the standings, the
- * races, the dates) is read off the captures.
+ * Bray Sailing Club has scored on HalSail since 2025, where a results URL
+ * names one (racing class × series) pair by its HalSail `seriesId`. Before
+ * that it published from its own website: the cruisers in Sail100, the
+ * dinghies in Sailwave. This file groups those pages into as-published series
+ * — the cruiser season's tandem series become one series of several pages, a
+ * regatta's classes one series with a page per class — and pins what the
+ * pages cannot state for themselves: the season, the slug, the display names.
+ * Everything else (the standings, the races, the dates) is read off the
+ * captures.
  */
 
 import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { extname, join } from 'node:path';
 
 export const SERIES_FILE = 'sources/series.json';
 /** Where results fragments land, mirroring the endpoint's path. */
@@ -22,20 +24,49 @@ export const PUBLIC_DIR = 'sources/halsail.com/Result/Public';
 
 export const HALSAIL = 'https://halsail.com';
 
-export interface ArchivePage {
-  /** HalSail's id for this (class × series) — the unit every results URL
-   *  takes. */
-  halsailSeriesId: number;
-  /** The fleet's display name in Sail Scoring. Never changed once ingested:
-   *  fleet ids are derived from it. */
+interface PageBase {
+  /** The fleet's display name in Sail Scoring — or, for a page published as
+   *  several `sections`, the page's. Never changed once ingested: fleet ids
+   *  are derived from it. */
   name: string;
   /** The page's sub-path segment within its event. Public URL; never
    *  changed. Omitted when the event has a single page. */
   slug?: string;
-  /** HalSail's caption for the page as captured ("Cruisers, Cruisers Overall
-   *  2026"), checked on every emit so a re-capture that moves under us is
+  /** The page's own title as captured — HalSail's caption ("Cruisers,
+   *  Cruisers Overall 2026"), or a club page's heading ("Overall series
+   *  2023") — checked on every emit so a re-capture that moves under us is
    *  noticed rather than absorbed. */
   title: string;
+}
+
+/** A page of Bray's HalSail results. */
+export interface HalsailPage extends PageBase {
+  /** HalSail's id for this (class × series) — the unit every results URL
+   *  takes. */
+  halsailSeriesId: number;
+}
+
+/** A results page the club published on its own website. */
+export interface ClubPage extends PageBase {
+  /** The page's URL, as the club's results index links it. */
+  url: string;
+  /** Sailwave: the page's standings sections, by heading, published as the
+   *  members of one combined page — a regatta whose classes the club
+   *  published on one page. */
+  sections?: string[];
+  /** Sail100: capture each race's own page, linked from its column header,
+   *  and publish it as the race's detail table. */
+  races?: true;
+  /** Read the capture as windows-1252, overriding what the page declares —
+   *  only where that declaration is known to be wrong (see
+   *  CLARIFICATIONS.md). */
+  encoding?: 'windows-1252';
+}
+
+export type ArchivePage = HalsailPage | ClubPage;
+
+export function isClubPage(page: ArchivePage): page is ClubPage {
+  return 'url' in page;
 }
 
 export interface ArchiveSeries {
@@ -62,10 +93,21 @@ export function readSeries(): ArchiveSeries[] {
   return series;
 }
 
-export function boatFile(page: ArchivePage): string {
+export function boatFile(page: HalsailPage): string {
   return join(BOAT_DIR, `${page.halsailSeriesId}.html`);
 }
 
-export function publicUrl(page: ArchivePage): string {
-  return `${HALSAIL}/Result/Public/${page.halsailSeriesId}`;
+/** Where a club-hosted URL is captured: `sources/<host>/<path>`, mirroring
+ *  the URL, with `.html` added to a path that has no extension (an upload's
+ *  `/uploads/{id}/display`). A linked race page lands beside the standings
+ *  that link it, under the name the link gives. */
+export function captureFile(url: string): string {
+  const { host, pathname } = new URL(url);
+  const path = decodeURIComponent(pathname);
+  return join('sources', host, extname(path) ? path : `${path}.html`);
+}
+
+/** The file a page is captured to, whichever site published it. */
+export function pageFile(page: ArchivePage): string {
+  return isClubPage(page) ? captureFile(page.url) : boatFile(page);
 }

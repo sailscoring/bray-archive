@@ -7,9 +7,10 @@ covers the working conventions.
 ## What this repo is
 
 A data pipeline, not an application. It captures Bray Sailing Club's
-HalSail results verbatim and emits the **as-published** ingest config (app
-ADR-010) that feeds them into Sail Scoring's `bsc` workspace — ingested
-faithfully, never re-scored.
+published results verbatim — HalSail since 2025; Sail100 and Sailwave pages
+on the club's own website for 2021–2024 — and emits the **as-published**
+ingest config (app ADR-010) that feeds them into Sail Scoring's `bsc`
+workspace — ingested faithfully, never re-scored.
 
 It is a sibling of `irish-sailing-archive`, `ksc-archive`, `hyc-archive`,
 `dbsc-archive` and `iodai-archive`, and closest in shape to
@@ -35,50 +36,59 @@ Then, from the app checkout:
 
 ## Rules that are easy to get wrong
 
-1. **Be a good citizen to the server.** Keep the single-threaded 0.75 s delay
-   in `scripts/capture.ts`; never parallelise. Files on disk are reused, so
-   re-runs are cheap — `--refresh` should be rare.
+1. **Be a good citizen to the servers.** Keep the single-threaded 0.75 s
+   delay in `scripts/capture.ts`; never parallelise. Files on disk are
+   reused, so re-runs are cheap — `--refresh` should be rare. The club's
+   website refuses requests without an HTML `Accept` header, and some
+   user-agent strings; keep the capture's headers.
 
 2. **Source pages are verbatim and third-party.** Everything under
-   `sources/halsail.com/` is unmodified published output, kept for
+   `sources/` except `series.json` is unmodified published output, kept for
    reproducibility. Do not edit it, do not transcode it, and do not
-   relicense it — see README "Licensing".
+   relicense it — see README "Licensing". A page whose declared encoding is
+   wrong gets an `encoding` override in `series.json`, never a re-encoded
+   file.
 
 3. **Capture the fragment, not the page.** `halsail.com/Result/Public/{id}`
    is a shell with no results in it; the results are
    `/Result/_Boat/{id}`. Never read either through a fetcher that converts
    to markdown or summarises — it sees a loading spinner and reports no data.
 
-4. **Never decode a capture by hand.** Use the app's `decodeCapture` and
-   `parseHalsailLiveHtml` — the same readers `archive-generate` uses, so the
-   config can never disagree with what gets ingested. A local
-   re-implementation is how the two drift apart.
+4. **Never decode a capture by hand.** Use the app's `decodeCapture` and its
+   HalSail, Sail100 and Sailwave parsers — the same readers
+   `archive-generate` uses, so the config can never disagree with what gets
+   ingested. A local re-implementation is how the two drift apart.
 
-5. **Never change an emitted `key` or `slug`, or a page's `name`.** Series
+5. **Never record the results site's credentials.** The club's index pages
+   link `results.braysailingclub.ie` with a user name and password in the
+   URL; the site doesn't need them. `series.json` holds the URLs without
+   them.
+
+6. **Never change an emitted `key` or `slug`, or a page's `name`.** Series
    ids are deterministic UUIDv5 over `bray-archive/series/<key>` and fleet ids
    are derived from the page name, so renaming either orphans the ingested
    rows; the slugs are public URLs. Any of these is a migration — a managed
    301 (app `pnpm redirects`) plus a delete of the orphaned row — not a
    rename.
 
-6. **The caption check is not noise.** `sources/series.json` records each
-   page's HalSail caption as captured, and `pnpm emit-as-published` fails
+7. **The title check is not noise.** `sources/series.json` records each
+   page's title (HalSail's caption, or a club page's heading) as captured, and `pnpm emit-as-published` fails
    when a capture no longer matches. A club re-publishing a page under a
    different name is a change to review, not one to absorb on the way past.
 
-7. **Only real published data.** If something is missing, leave it missing
+8. **Only real published data.** If something is missing, leave it missing
    — do not fabricate, interpolate, or guess. Dates come from the races a
    page published, and nothing else.
 
-8. **Record every judgement call in [`CLARIFICATIONS.md`](CLARIFICATIONS.md).**
+9. **Record every judgement call in [`CLARIFICATIONS.md`](CLARIFICATIONS.md).**
    State what is verified, mark what is inferred, and put the rest to the
    club as a question.
 
 ## Relationship to the app repo
 
 This repo assumes the sibling app checkout exists at `../sailscoring`. It
-**reuses** the app's live-HalSail parser, capture decoder and id derivation
-by relative import (`../sailscoring/lib/archive-kit/…`) rather than forking
+**reuses** the app's parsers, capture decoder and id derivation by relative
+import (`../sailscoring/lib/archive-kit/…`) rather than forking
 them. `jsdom` is a direct dependency here because the parser needs it.
 
 The as-published toolkit (parsers, generator, ingest client) stays in the

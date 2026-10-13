@@ -13,7 +13,7 @@ import { join } from 'node:path';
 
 import { JSDOM } from 'jsdom';
 
-import { PUBLIC_DIR, readSeries } from './series';
+import { PUBLIC_DIR, isClubPage, readSeries } from './series';
 
 function main(): void {
   const shells = readdirSync(PUBLIC_DIR).filter((f) => f.endsWith('.html'));
@@ -21,7 +21,9 @@ function main(): void {
     console.error(`No shell in ${PUBLIC_DIR} — run pnpm capture first.`);
     process.exit(1);
   }
-  const archived = new Set(readSeries().flatMap((s) => s.pages.map((p) => p.halsailSeriesId)));
+  const archived = new Set(
+    readSeries().flatMap((s) => s.pages.flatMap((p) => (isClubPage(p) ? [] : [p.halsailSeriesId]))),
+  );
   const doc = JSDOM.fragment(readFileSync(join(PUBLIC_DIR, shells[0]), 'utf8'));
 
   for (const option of doc.querySelectorAll('#ddRacingClasses option')) {

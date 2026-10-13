@@ -10,6 +10,11 @@
  * series' shell carries the club's whole catalog of classes and series, which
  * `pnpm catalog` lists when adding a series.
  *
+ * Pages from before HalSail are fetched from the club's own website, at the
+ * URL its results index links. A Sail100 page marked `races` also has each
+ * race's own page fetched, from the link in that race's column header, and
+ * saved beside it.
+ *
  * Single-threaded with a delay between requests, never parallelised. Existing
  * files are reused rather than re-fetched: a finished series' results are
  * frozen, so `--refresh` matters only while one is still being sailed.
@@ -17,14 +22,29 @@
  * Files are written as received — bytes, not re-encoded.
  */
 
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 
-import { BOAT_DIR, HALSAIL, PUBLIC_DIR, boatFile, readSeries } from './series';
+import { decodeCapture } from '../../sailscoring/lib/archive-kit/capture-encoding';
+import { parseSail100Html } from '../../sailscoring/lib/archive-kit/sail100-html';
+
+import {
+  HALSAIL,
+  PUBLIC_DIR,
+  boatFile,
+  captureFile,
+  isClubPage,
+  readSeries,
+  type ClubPage,
+} from './series';
 
 const DELAY_MS = 750;
-// Some HalSail front-ends refuse the default fetch agent.
-const HEADERS = { 'User-Agent': 'Mozilla/5.0 (sailscoring bray-archive capture)' };
+const HEADERS = {
+  // Some HalSail front-ends refuse the default fetch agent, and the club's
+  // website answers 406 to a request that doesn't accept HTML.
+  'User-Agent': 'Mozilla/5.0 (sailscoring bray-archive capture)',
+  Accept: 'text/html,*/*',
+};
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -40,42 +60,57 @@ async function fetchTo(url: string, path: string): Promise<boolean> {
     console.warn(`  ! suspiciously short (${body.length} bytes) ${url}`);
     return false;
   }
+  mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, body);
   return true;
+}
+
+/** Fetch `url` to `path` unless it is already on disk; true when fetched. */
+async function capture(url: string, path: string, refresh: boolean, note = ''): Promise<boolean> {
+  if (!refresh && existsSync(path)) {
+    console.log(`  = ${path}`);
+    return false;
+  }
+  const ok = await fetchTo(url, path);
+  if (ok) console.log(`  + ${path}${note}`);
+  await sleep(DELAY_MS);
+  return ok;
+}
+
+/** The race pages a captured Sail100 standings page links to, as URLs. */
+function raceUrls(page: ClubPage): string[] {
+  const { text } = decodeCapture(readFileSync(captureFile(page.url)), {
+    encoding: page.encoding,
+  });
+  const { raceLinks } = parseSail100Html(text);
+  if (raceLinks.length === 0) throw new Error(`${page.url}: no Sail100 standings to follow`);
+  return raceLinks[0].flatMap((link) => (link ? [new URL(link, page.url).href] : []));
 }
 
 async function main(): Promise<void> {
   const refresh = process.argv.slice(2).includes('--refresh');
   const pages = readSeries().flatMap((s) => s.pages);
-
-  mkdirSync(BOAT_DIR, { recursive: true });
-  mkdirSync(PUBLIC_DIR, { recursive: true });
   console.log(`${pages.length} page${pages.length === 1 ? '' : 's'} listed`);
 
   let fetched = 0;
-  const seed = pages[0];
-  if (seed) {
+  const seed = pages.find((p) => !isClubPage(p));
+  if (seed && !isClubPage(seed)) {
     const shell = join(PUBLIC_DIR, `${seed.halsailSeriesId}.html`);
-    if (refresh || !existsSync(shell)) {
-      if (await fetchTo(`${HALSAIL}/Result/Public/${seed.halsailSeriesId}`, shell)) {
-        fetched++;
-        console.log(`  + ${shell} (catalog)`);
-      }
-      await sleep(DELAY_MS);
-    }
+    const url = `${HALSAIL}/Result/Public/${seed.halsailSeriesId}`;
+    if (await capture(url, shell, refresh, ' (catalog)')) fetched++;
   }
 
   for (const page of pages) {
-    const path = boatFile(page);
-    if (!refresh && existsSync(path)) {
-      console.log(`  = ${path}`);
+    if (!isClubPage(page)) {
+      const url = `${HALSAIL}/Result/_Boat/${page.halsailSeriesId}`;
+      if (await capture(url, boatFile(page), refresh)) fetched++;
       continue;
     }
-    if (await fetchTo(`${HALSAIL}/Result/_Boat/${page.halsailSeriesId}`, path)) {
-      fetched++;
-      console.log(`  + ${path}`);
+    if (await capture(page.url, captureFile(page.url), refresh)) fetched++;
+    if (!page.races || !existsSync(captureFile(page.url))) continue;
+    for (const url of raceUrls(page)) {
+      if (await capture(url, captureFile(url), refresh)) fetched++;
     }
-    await sleep(DELAY_MS);
   }
 
   console.log(`${fetched} fetched\n\nNext: pnpm emit-as-published`);
