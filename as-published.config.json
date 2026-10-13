@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "out": "as-published",
+  "series": [
+    {
+      "key": "bray-2025-26-winter-series",
+      "id": "691e3086-faa5-5ef3-9800-8facb8a68e2b",
+      "publishedSlug": "2025-26",
+      "name": "Winter Series 2025/26",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2025-11-09",
+      "endDate": "2026-04-19",
+      "seriesNote": "Bray Sailing Club scores this series high-point (HalSail's \"HP scoring\"): the highest total wins, and a boat that did not come to the start scores 0.",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Overall",
+          "subPath": "winter-series",
+          "file": "sources/halsail.com/Result/_Boat/93438.html"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-cruisers",
+      "id": "994902ec-4d73-5270-b52c-0c344aa895d3",
+      "publishedSlug": "2026",
+      "name": "Cruisers 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-05-04",
+      "endDate": "2026-09-20",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday and Sunday series and the Instructor races are scored separately and are not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's HalSail results.",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Overall",
+          "subPath": "cruisers/overall",
+          "file": "sources/halsail.com/Result/_Boat/95761.html"
+        },
+        {
+          "name": "Saturday Series",
+          "subPath": "cruisers/saturday",
+          "file": "sources/halsail.com/Result/_Boat/95763.html"
+        },
+        {
+          "name": "Weekday Series",
+          "subPath": "cruisers/weekday",
+          "file": "sources/halsail.com/Result/_Boat/95764.html"
+        },
+        {
+          "name": "Coastal Series",
+          "subPath": "cruisers/coastal",
+          "file": "sources/halsail.com/Result/_Boat/95762.html"
+        },
+        {
+          "name": "Holiday Series",
+          "subPath": "cruisers/holiday",
+          "file": "sources/halsail.com/Result/_Boat/95767.html"
+        },
+        {
+          "name": "Sunday Series",
+          "subPath": "cruisers/sunday",
+          "file": "sources/halsail.com/Result/_Boat/95768.html"
+        },
+        {
+          "name": "Instructor Races",
+          "subPath": "cruisers/instructor-races",
+          "file": "sources/halsail.com/Result/_Boat/95881.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "cruisers",
+          "label": "Cruisers 2026"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-junior-regatta",
+      "id": "abb75cd6-77d4-5638-b014-a6d8d9604641",
+      "publishedSlug": "2026",
+      "name": "Junior Regatta 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-07-16",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "ILCA",
+          "subPath": "junior-regatta/ilca",
+          "file": "sources/halsail.com/Result/_Boat/97534.html"
+        },
+        {
+          "name": "Mixed PY",
+          "subPath": "junior-regatta/mixed-py",
+          "file": "sources/halsail.com/Result/_Boat/97533.html"
+        },
+        {
+          "name": "Picos",
+          "subPath": "junior-regatta/picos",
+          "file": "sources/halsail.com/Result/_Boat/97535.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "junior-regatta",
+          "label": "Junior Regatta 2026"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-keelboat-regatta",
+      "id": "037743c4-f4b5-52da-80ff-83c6c24d15c4",
+      "publishedSlug": "2026",
+      "name": "Keelboat Regatta 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-07-18",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Overall",
+          "subPath": "keelboat-regatta",
+          "file": "sources/halsail.com/Result/_Boat/97551.html"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-midsummer-twilight-regatta",
+      "id": "6fa2a3f7-1544-5bc1-bbf6-96b311c3ae88",
+      "publishedSlug": "2026",
+      "name": "Midsummer Twilight Regatta 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-06-20",
+      "endDate": "2026-06-21",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "ILCA",
+          "subPath": "midsummer-twilight-regatta/ilca",
+          "file": "sources/halsail.com/Result/_Boat/96904.html"
+        },
+        {
+          "name": "Mixed PY",
+          "subPath": "midsummer-twilight-regatta/mixed-py",
+          "file": "sources/halsail.com/Result/_Boat/96905.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "midsummer-twilight-regatta",
+          "label": "Midsummer Twilight Regatta 2026"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-murdoch-regatta",
+      "id": "38021d54-1661-5096-bff8-49600c513a5e",
+      "publishedSlug": "2026",
+      "name": "Murdoch Regatta 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-08-15",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "ILCA",
+          "subPath": "murdoch-regatta/ilca",
+          "file": "sources/halsail.com/Result/_Boat/97985.html"
+        },
+        {
+          "name": "PY Class 1",
+          "subPath": "murdoch-regatta/py-class-1",
+          "file": "sources/halsail.com/Result/_Boat/97987.html"
+        },
+        {
+          "name": "PY Class 2",
+          "subPath": "murdoch-regatta/py-class-2",
+          "file": "sources/halsail.com/Result/_Boat/97988.html"
+        }
+      ],
+      "folders": [
+        {
+          "path": "murdoch-regatta",
+          "label": "Murdoch Regatta 2026"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-single-handed",
+      "id": "c99eb5d7-44a2-52b1-81bf-9f91ed77b17c",
+      "publishedSlug": "2026",
+      "name": "Single Handed Race 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-09-20",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Overall",
+          "subPath": "single-handed",
+          "file": "sources/halsail.com/Result/_Boat/98782.html"
+        }
+      ]
+    },
+    {
+      "key": "bray-2026-summer-dinghy-series",
+      "id": "53ca8a8e-d440-553f-9de1-84c85b05909f",
+      "publishedSlug": "2026",
+      "name": "Summer Dinghy Series 2026",
+      "venue": "Bray",
+      "venueUrl": "https://www.braysailingclub.ie",
+      "venueLogoUrl": "https://logos.sailscoring.ie/bray-sc.png",
+      "startDate": "2026-05-03",
+      "endDate": "2026-09-20",
+      "seriesNote": "Bray Sailing Club scores this series high-point (HalSail's \"HP scoring\"): the highest total wins, and a boat that did not come to the start scores 0.",
+      "source": "halsail-live",
+      "fleets": [
+        {
+          "name": "Overall",
+          "subPath": "summer-dinghy-series",
+          "file": "sources/halsail.com/Result/_Boat/96048.html"
+        }
+      ]
+    }
+  ]
+}

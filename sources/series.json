@@ -1,0 +1,90 @@
+{
+  "series": [
+    {
+      "key": "bray-2026-cruisers",
+      "season": "2026",
+      "slug": "cruisers",
+      "name": "Cruisers 2026",
+      "seriesNote": "The Overall series counts the Saturday, Weekday and Coastal races. The Holiday and Sunday series and the Instructor races are scored separately and are not part of it. Scored with progressive ECHO handicaps, and first published on Bray Sailing Club's HalSail results.",
+      "pages": [
+        { "halsailSeriesId": 95761, "name": "Overall", "slug": "overall", "title": "Cruisers, Cruisers Overall 2026" },
+        { "halsailSeriesId": 95763, "name": "Saturday Series", "slug": "saturday", "title": "Cruisers, Cruisers Saturday Series 2026" },
+        { "halsailSeriesId": 95764, "name": "Weekday Series", "slug": "weekday", "title": "Cruisers, Cruisers Weekday Series 2026" },
+        { "halsailSeriesId": 95762, "name": "Coastal Series", "slug": "coastal", "title": "Cruisers, Cruisers Coastal Series 2026" },
+        { "halsailSeriesId": 95767, "name": "Holiday Series", "slug": "holiday", "title": "Cruisers, Cruiser Holiday Series 2026" },
+        { "halsailSeriesId": 95768, "name": "Sunday Series", "slug": "sunday", "title": "Cruisers, Cruiser Sunday Series 2026" },
+        { "halsailSeriesId": 95881, "name": "Instructor Races", "slug": "instructor-races", "title": "Cruisers, Instructor Races 2026" }
+      ]
+    },
+    {
+      "key": "bray-2026-keelboat-regatta",
+      "season": "2026",
+      "slug": "keelboat-regatta",
+      "name": "Keelboat Regatta 2026",
+      "pages": [
+        { "halsailSeriesId": 97551, "name": "Overall", "title": "Cruisers, 2026 Keelboat Regatta" }
+      ]
+    },
+    {
+      "key": "bray-2026-single-handed",
+      "season": "2026",
+      "slug": "single-handed",
+      "name": "Single Handed Race 2026",
+      "pages": [
+        { "halsailSeriesId": 98782, "name": "Overall", "title": "Race 1, 20 Sep 2026 17:35:00, race officer was N/A, wind was -" }
+      ]
+    },
+    {
+      "key": "bray-2026-summer-dinghy-series",
+      "season": "2026",
+      "slug": "summer-dinghy-series",
+      "name": "Summer Dinghy Series 2026",
+      "seriesNote": "Bray Sailing Club scores this series high-point (HalSail's \"HP scoring\"): the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "halsailSeriesId": 96048, "name": "Overall", "title": "F15Plus, Summer Dinghy Series 2026 · HP scoring" }
+      ]
+    },
+    {
+      "key": "bray-2026-midsummer-twilight-regatta",
+      "season": "2026",
+      "slug": "midsummer-twilight-regatta",
+      "name": "Midsummer Twilight Regatta 2026",
+      "pages": [
+        { "halsailSeriesId": 96904, "name": "ILCA", "slug": "ilca", "title": "Midsummer Twilight Regatta 2026 - ILCA, ILCA Fleet" },
+        { "halsailSeriesId": 96905, "name": "Mixed PY", "slug": "mixed-py", "title": "Midsummer Twilight Regatta 2026 - mixed PY , Mixed PY Fleet" }
+      ]
+    },
+    {
+      "key": "bray-2026-junior-regatta",
+      "season": "2026",
+      "slug": "junior-regatta",
+      "name": "Junior Regatta 2026",
+      "pages": [
+        { "halsailSeriesId": 97534, "name": "ILCA", "slug": "ilca", "title": "2026 Junior Regatta ILCA, 2026 Junior Regatta ILCA" },
+        { "halsailSeriesId": 97533, "name": "Mixed PY", "slug": "mixed-py", "title": "2026 Junior Regatta Mixed PY, 2026 Junior Regatta Mixed PY" },
+        { "halsailSeriesId": 97535, "name": "Picos", "slug": "picos", "title": "2026 Junior Regatta Picos, 2026 Junior Regatta Picos" }
+      ]
+    },
+    {
+      "key": "bray-2026-murdoch-regatta",
+      "season": "2026",
+      "slug": "murdoch-regatta",
+      "name": "Murdoch Regatta 2026",
+      "pages": [
+        { "halsailSeriesId": 97985, "name": "ILCA", "slug": "ilca", "title": "Murdoch Regatta 2026 - ILCA, Murdoch Regatta 2026 - ILCA" },
+        { "halsailSeriesId": 97987, "name": "PY Class 1", "slug": "py-class-1", "title": "Murdoch Regatta 2026 - PY Class 1, Murdoch Regatta 2026 - PY Class 1" },
+        { "halsailSeriesId": 97988, "name": "PY Class 2", "slug": "py-class-2", "title": "Murdoch Regatta 2026 - PY Class 2, Murdoch Regatta 2026 - PY Class 2" }
+      ]
+    },
+    {
+      "key": "bray-2025-26-winter-series",
+      "season": "2025-26",
+      "slug": "winter-series",
+      "name": "Winter Series 2025/26",
+      "seriesNote": "Bray Sailing Club scores this series high-point (HalSail's \"HP scoring\"): the highest total wins, and a boat that did not come to the start scores 0.",
+      "pages": [
+        { "halsailSeriesId": 93438, "name": "Overall", "title": "F15Plus, Winter Series 2025/2026 (dinghies) · HP scoring" }
+      ]
+    }
+  ]
+}

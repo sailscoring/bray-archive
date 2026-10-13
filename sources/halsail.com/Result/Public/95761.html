@@ -1,0 +1,642 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Sailing results from Bray Sailing Club</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="description" content="Sailing regatta results from Bray Sailing Club" />
+    <meta name="theme-color" content="#2196f3" />
+
+    
+    
+
+    
+    <link href="/Bundles/Hal_StyleBundle?v=cHuzNNwV4_ru9tQ5fkzAHomJpv3psVX1vTzt3Uv9Z9E1" rel="stylesheet"/>
+
+
+    
+    
+    <style>
+        .badge {
+            width: 100%;
+        }
+
+        .w80 {
+            max-width: 80px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .line2 {
+            display: block;
+            font-size: 80%;
+        }
+
+        .white {
+            color: white;
+        }
+
+        optgroup.optWithoutResults {
+            font-size: 80%;
+            font-weight: normal;
+            color: var(--bs-danger);
+        }
+
+        optgroup.optWithResults{
+
+            color: var(--bs-success);
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td, th {
+            padding-left: 2px !important;
+            padding-right: 2px !important;
+            padding-top: 0 !important;
+            padding-bottom: 0 !important;
+        }
+
+        td.place, td.rank, th.place, th.rank {
+            width: 70px;
+            font-weight: bold;
+        }
+
+        tfoot tr td {
+            background-color: azure;
+        }
+
+        .btn-sm {
+            padding: 1px 3px 1px 3px;
+            border: 0;
+        }
+
+        div.sailtext{
+            font-weight: bold;
+        }
+
+        td.individualpoints {
+            font-weight: bold;
+        }
+
+        img.countryflag {
+            height: 16px;
+            margin: 0 2px 0 2px;
+        }
+
+        .pdf {
+            color: var(--bs-light)
+        }
+
+
+    </style>
+
+
+
+
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2N7K91KX4L"></script>
+    <script src="/Scripts/BS5/bootstrap.bundle.min.js"></script>
+    <script src="/Bundles/HalEarly_ScriptBundle?v=j7EVPdURn8Ds-piyG0P8MNNmHqi3bY_afkglyKdwWLc1"></script>
+
+
+</head>
+
+<body>
+    
+    <div id="containertop" class="container-xxl">
+
+        <div class="halPanel" id="body">
+            
+
+
+
+
+
+
+
+    <div id="divBanner" class="row">
+        <div class="col text-center" style="margin-bottom: 2px;">
+            <div class="clublogo text-center">
+                <img src="https://boxstuff-development-thumbnails.s3.amazonaws.com/813815_200.jpg" alt="Club Banner" style="max-width: 100%; height: auto;" />
+            </div>
+        </div>
+    </div>
+    <div class="smallspacer"></div>
+    <div id="divClubName" class="row">
+        <div class="col text-center">
+            <h1 class="fs-4">
+                Results from
+                    <a href="https://www.braysailingclub.ie/" target="_blank">Bray Sailing Club</a>
+                            </h1>
+        </div>
+    </div>
+<div id="divSelectors" class="row halselectors">
+    
+    <div class="col" id="RacingClassSelector" style="padding-right: 1px">
+        <div class="badge bg-primary text-center" style="padding: 4px;">
+            <select id="ddRacingClasses" class="w-100 fs-5 fw-bold">
+                    <optgroup label="Classes with results" class="optWithResults">
+                                <option value="34586" class="c34586">
+                                    2026 Junior Regatta ILCA
+                                </option>
+                                <option value="34587" class="c34587">
+                                    2026 Junior Regatta Mixed PY
+                                </option>
+                                <option value="34588" class="c34588">
+                                    2026 Junior Regatta Picos
+                                </option>
+                                <option value="31540" class="c31540" selected="selected">
+                                    Cruisers
+                                </option>
+                                <option value="31519" class="c31519">
+                                    F15Plus
+                                </option>
+                                <option value="32328" class="c32328">
+                                    Junior Regatta 2025 Lasers
+                                </option>
+                                <option value="32327" class="c32327">
+                                    Junior Regatta 2025 Mixed PY
+                                </option>
+                                <option value="32326" class="c32326">
+                                    Junior Regatta 2025 Picos
+                                </option>
+                                <option value="32278" class="c32278">
+                                    MidSummer 2025 other dinghies
+                                </option>
+                                <option value="31559" class="c31559">
+                                    Midsummer 2025 ILCA
+                                </option>
+                                <option value="34373" class="c34373">
+                                    Midsummer Twilight Regatta 2026 - ILCA
+                                </option>
+                                <option value="34376" class="c34376">
+                                    Midsummer Twilight Regatta 2026 - mixed PY 
+                                </option>
+                                <option value="32837" class="c32837">
+                                    Murdoch Dinghy Regatta 2025 - double handed
+                                </option>
+                                <option value="32836" class="c32836">
+                                    Murdoch Dinghy Regatta 2025 - single handed
+                                </option>
+                                <option value="34680" class="c34680">
+                                    Murdoch Regatta 2026 - ILCA
+                                </option>
+                                <option value="34682" class="c34682">
+                                    Murdoch Regatta 2026 - PY Class 1
+                                </option>
+                                <option value="34683" class="c34683">
+                                    Murdoch Regatta 2026 - PY Class 2
+                                </option>
+                                <option value="32265" class="c32265">
+                                    Single Handed 2025
+                                </option>
+
+                    </optgroup>
+                                    <optgroup label="Classes with no results yet" class="optWithoutResults">
+                                <option value="32235" class="c32235 text-danger">
+                                    Keelboat Regatta 2025
+                                </option>
+
+                    </optgroup>
+            </select>
+        </div>
+    </div>
+
+    
+    <div class="col" id="SerySelector" style="padding-left: 1px">
+        <div class="badge bg-primary text-center" style="padding: 4px;">
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34586 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97534" class="c34586 text-success" data-cssclass="c34586 text-success">
+                                        2026 Junior Regatta ILCA
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34587 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97533" class="c34587 text-success" data-cssclass="c34587 text-success">
+                                        2026 Junior Regatta Mixed PY
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34588 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97535" class="c34588 text-success" data-cssclass="c34588 text-success">
+                                        2026 Junior Regatta Picos
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd31540 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="86891" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Holiday 2025
+                                    </option>
+                                    <option value="86888" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Overall (ECHO) 2025
+                                    </option>
+                                    <option value="86895" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Weekday 2025
+                                    </option>
+                                    <option value="86894" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruiser Sundays 2025
+                                    </option>
+                                    <option value="86890" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Coastal 2025
+                                    </option>
+                                    <option value="86896" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Saturdays 2025
+                                    </option>
+                                    <option value="91432" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Instructor Race 2025
+                                    </option>
+                                    <option value="95768" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruiser Sunday Series 2026
+                                    </option>
+                                    <option value="95767" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruiser Holiday Series 2026
+                                    </option>
+                                    <option value="95761" class="c31540 text-success" data-cssclass="c31540 text-success" selected="selected">
+                                        Cruisers Overall 2026
+                                    </option>
+                                    <option value="95763" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Saturday Series 2026
+                                    </option>
+                                    <option value="95764" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Weekday Series 2026
+                                    </option>
+                                    <option value="95881" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Instructor Races 2026
+                                    </option>
+                                    <option value="95762" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        Cruisers Coastal Series 2026
+                                    </option>
+                                    <option value="97551" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        2026 Keelboat Regatta
+                                    </option>
+                                    <option value="98782" class="c31540 text-success" data-cssclass="c31540 text-success">
+                                        2026 Single Handed
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd31519 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="86846" class="c31519 text-success" data-cssclass="c31519 text-success">
+                                        Winter Series 2024/25
+                                    </option>
+                                    <option value="86876" class="c31519 text-success" data-cssclass="c31519 text-success">
+                                        Dinghies Sunday
+                                    </option>
+                                    <option value="93438" class="c31519 text-success" data-cssclass="c31519 text-success">
+                                        Winter Series 2025/2026 (dinghies)
+                                    </option>
+                                    <option value="96048" class="c31519 text-success" data-cssclass="c31519 text-success">
+                                        Summer Dinghy Series 2026
+                                    </option>
+                                    <option value="99313" class="c31519 text-success" data-cssclass="c31519 text-success">
+                                        2026/2027 Winter Dinghy Series
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                                    <option value="89690" class="c31519 text-danger" data-cssclass="c31519 text-danger">
+                                        MidSummer Regatta
+                                    </option>
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32328 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="90076" class="c32328 text-success" data-cssclass="c32328 text-success">
+                                        Junior Regatta 2025
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32327 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="90082" class="c32327 text-success" data-cssclass="c32327 text-success">
+                                        Junior Regatta 2025
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32326 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="90078" class="c32326 text-success" data-cssclass="c32326 text-success">
+                                        Junior Regatta 2025
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32235 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                                    <option value="89770" class="c32235 text-danger" data-cssclass="c32235 text-danger">
+                                        Keelboat Regatta 2025
+                                    </option>
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32278 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="89874" class="c32278 text-success" data-cssclass="c32278 text-success">
+                                        MidSummer Others
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd31559 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="87004" class="c31559 text-success" data-cssclass="c31559 text-success">
+                                        MidSummer Lasers
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34373 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="96904" class="c34373 text-success" data-cssclass="c34373 text-success">
+                                        ILCA Fleet
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34376 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="96905" class="c34376 text-success" data-cssclass="c34376 text-success">
+                                        Mixed PY Fleet
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32837 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="91163" class="c32837 text-success" data-cssclass="c32837 text-success">
+                                        Murdoch Dinghy Regatta 2025 - mixed PY fleet
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32836 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="91162" class="c32836 text-success" data-cssclass="c32836 text-success">
+                                        Murdoch Dinghy Regatta 2025 - mixed Laser fleet
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34680 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97985" class="c34680 text-success" data-cssclass="c34680 text-success">
+                                        Murdoch Regatta 2026 - ILCA
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34682 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97987" class="c34682 text-success" data-cssclass="c34682 text-success">
+                                        Murdoch Regatta 2026 - PY Class 1
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd34683 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="97988" class="c34683 text-success" data-cssclass="c34683 text-success">
+                                        Murdoch Regatta 2026 - PY Class 2
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+                <select class="ddsery w-100 fs-5 fw-bold" id=dd32265 fw-bold style="display: none;">
+                        <optgroup label="Series with results" class="optWithResults">
+                                    <option value="89816" class="c32265 text-success" data-cssclass="c32265 text-success">
+                                        Single Handed 2025
+                                    </option>
+                        </optgroup>
+                                            <optgroup label="Series with no results yet" class="optWithoutResults">
+                        </optgroup>
+                </select>
+        </div>
+    </div>
+
+    
+</div>
+
+<div id="divSpinner" class="row" style="display: none;">
+    <div class="col text-center">
+        <i class="fs-1 bi-hourglass-split" style="cursor: pointer;"></i>
+    </div>
+</div>
+
+<div id="divResults"></div>
+
+
+            <span style="clear: both; display: block;"></span>
+        </div>
+
+        <div id="containerbottom" class="halFooterPanel d-print-none">
+            <a id="halfoot"></a>
+            <div class="float-start d-sm-inline-block">
+<a class="d-print-none btn-sm btn-outline-primary fs-5" data-bs-toggle="tooltip" href="/" title="Go to home page"><i class="bi-house" tabindex="-1"></i></a>                    &nbsp;
+                <div class="d-none d-lg-inline-block">
+                    &nbsp;<i class="bi-c-circle-fill" style="cursor: pointer;"></i>&nbsp;2026 - HalSail Ltd. Site code updated on 12 October 2026 at 08:31:22
+                </div>
+            </div>
+            <div class="float-end">
+                <button id="btnPrint" type="button" class="btn btn-sm btn-light d-none d-md-inline-block" title="Print this page" data-bs-toggle="tooltip">
+                    <i class="bi-printer-fill" style="cursor: pointer;"></i>
+                </button>
+            </div>
+            <span style="clear: both; display: block;"></span>
+        </div>
+
+        <div class="halFooterPanel d-none d-print-block">
+            <div id="logorow" class="row ">
+                <div class="col-2 text-start">
+                    <img src="/Images/Logos/HalLogo32x52.png" alt="logo" style="max-height: 16px;" />
+                </div>
+                <div class="col text-center">
+                    HalSail<span id="spanLayoutPrintDateTime"></span>
+                </div>
+                <div class="col-2 text-end">
+                    <img src="/Images/Logos/HalLogo32x52.png" alt="logo" style="max-height: 16px;" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="HalModal" class="modal" role="dialog">
+        
+    </div>
+
+    <div id="HalModalHelp" class="modal" role="dialog" data-bs-backdrop="static" style="z-index: 2000;">
+        
+    </div>
+
+    <div id="HalModalError" class="modal" role="dialog" style="z-index: 2500;">
+        
+    </div>
+
+    <div id="HalModalWait" class="modal" role="dialog" data-bs-backdrop="static">
+        
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-body text-center">
+                    <span><img alt="Loading" src="/Images/Loading/SpinnerSecondary-1s-200px.svg"></img></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="halsailLogoffModal" class="modal" role="dialog" data-bs-backdrop="static">
+        
+        <div class="modal-dialog modal-sm">
+            <div class="modal-content">
+                <div class="modal-header"><div class="container-fluid"><div class="row"><div class="col"><h3 class="modal-title">Warning: you have not used this page for almost half an hour</h3></div><div class="col-1"><i data-bs-dismiss="modal" style="color: var(--bs-danger);"><i class="fs-3 bi-x-circle-fill" style="cursor: pointer;"></i></i></div></div></div></div>
+                <div class="modal-body text-center">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col" style="border: 1px solid #999; padding: 0;">
+                                <div id="logoffProgressBar" class="progress-bar progress-bar-warning" role="progressbar" style="width: 0;">&nbsp;</div>
+                            </div>
+                        </div>
+                        <div class="largespacer"></div>
+                        <div class="row">
+                            <div class="col">
+                                You will be logged off unless you refresh the page.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<form action="/Account/LogOff" class="d-none" id="frmLogoff" method="post"><input name="__RequestVerificationToken" type="hidden" value="JUgY4E-5kTy2OvH1xNTDc72BYbOT9y3y6d7fLhbA9CbF4kJqJHZSZAd6RGWiwzClKqOZmpg7360j2g5GeS5lMJkM6BD81KcnCbphk4x7XLo1" /></form>
+</body>
+
+
+
+<script src="/Bundles/HalLate_ScriptBundle?v=LwlZDXGE2TYOzw5mi3l6P5QlGtc_wOxLGb5kgBsj7Lg1"></script>
+
+
+
+
+    <script>
+
+        $("#ddRacingClasses").change(function () {
+            var $this = $(this);
+            $(".ddsery").removeClass("changing").hide();
+            var seryDropdownId = "#dd" + $this.val();
+            $(seryDropdownId).addClass("changing").fadeIn(500, function () { $(seryDropdownId).removeClass("changing").trigger("change") });
+        });
+
+        $(".ddsery").change(function () {
+            ShowSery($(this).val());
+        });
+
+        function ShowSery(seryid) {
+            $("#divSpinner").show();
+            $("#divResults").slideUp(100, function () {
+                var urlResults = '/Result/_Boat' + '/' + seryid;   // url to use in the ajax call to get results
+                var urlToShow = urlResults.replace("_Boat", "Public");              // url to show in the browser's address bar
+                var separatorResults = "?";
+                var separatorToShow = "?";
+
+                // The following parameters need to be passed on in the ajax call and need to show in the browser address bar.
+
+                                
+                // The following parameters do not need to be passed on in the ajax call, but need to show in the browser address bar.
+                                                
+                $("#divResults").load(urlResults, function () {
+                    $(".sbhelm").click(function () {
+                        $("#divResults").load(urlResults.replace("_Boat", "_Helm"), function () {
+                            $(".sbboat").click(function () {
+                                LocationReload();
+                            });
+                        });
+                    });
+
+                    // Update the URL in the browser address bar
+                    window.history.pushState(null, null, urlToShow);
+                    $("#divSpinner").hide();
+                    $("#divResults").slideDown(1000, function() {
+                    });
+                });
+            });
+        }
+
+        $(document).ready(function () {
+            $("#ddRacingClasses").trigger("change");
+        });
+
+    </script>
+
+
+
+<script>
+    // Logout if the authentication cookie is about to expire
+    var msecsToLogoff = 25000;  // Give 25 seconds warning of logging off.
+    var logoffMsecs = msecsToLogoff;
+
+    function checkTimeout() {
+        // Check whether the user is inactive and should be timed out.
+        $.ajax("/Account/_CheckTimeout").done(function (data) {
+            var secondsToGo = parseInt(data);
+            if (secondsToGo >= 0) {
+                // NB. if secondsToGo is < 0 the user is not logged in.
+                if (secondsToGo <= 120) {
+                    // Less than 2 minutes to go before user is logged out by the system.
+                    setInterval(updateLogoffProgressBar, 1000);
+                    $("#halsailLogoffModal").modal("show");
+                } else {
+                    // Check again in 30 seconds.
+                    setTimeout(checkTimeout, 30000);
+                }
+            }
+        });
+    }
+
+    function updateLogoffProgressBar() {
+        var percentToGo = (100 - 100 * logoffMsecs / msecsToLogoff).toFixed(0);
+        $("#logoffProgressBar").attr("style", "width: " + percentToGo + "%;");
+        logoffMsecs = logoffMsecs - 1000;
+        if (logoffMsecs <= 0) { $("#frmLogoff").submit(); }
+    }
+
+    checkTimeout();
+</script>
+</html>
