@@ -97,6 +97,16 @@ id derivation by relative import (`../sailscoring/lib/archive-kit/…`) rather t
 them. The as-published toolkit (parsers, generator, ingest client) stays in
 the app; this repo contributes config and captures, not code, to the ingest.
 
+## Mirror of what's published on Sail Scoring
+
+`.github/workflows/mirror-published.yml` copies what the `bsc` workspace
+publishes on Sail Scoring into `published/` once a day: each page as stored,
+and its `.sailscoring.json` data file, laid out as below `/p/bsc/`, with a
+`manifest.json` of every publication. It leaves out the as-published series,
+whose source is already here, and keeps the files of anything later taken down.
+Nothing in `published/` is edited by hand or ingested. The app's
+`docs/design/as-published-archives.md` describes the job.
+
 ## Licensing
 
 - **Code** — `scripts/`: [MIT](LICENSE).
@@ -105,6 +115,8 @@ the app; this repo contributes config and captures, not code, to the ingest.
   `CLARIFICATIONS.md`: [CC0 1.0](LICENSE-DATA). These are extractions of
   published facts (series names, dates, structure), and facts are not
   copyrightable.
+- **Mirrored results** — `published/`: **not covered by either license**, for
+  the same reason as the source pages.
 - **Source pages** — the verbatim captures under `sources/halsail.com/`,
   `sources/results.braysailingclub.ie/` and `sources/www.braysailingclub.ie/`:
   **not covered by either license.** These are results published by Bray
